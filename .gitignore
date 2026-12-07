@@ -1,0 +1,12 @@
+target/
+*.jar
+!**/src/main/**/target/
+*.mv.db
+*.trace.db
+theatrebookingdb*
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
